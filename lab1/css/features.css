@@ -1,0 +1,46 @@
+/* ===== FEATURES ===== */
+.features {
+    padding: 80px 0;
+    padding-bottom: 0px;
+}
+
+.features__list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 64px;
+    align-items: start;
+}
+
+.features__item {
+    text-align: center;
+}
+
+.features__icon {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: var(--circle, #EEF2FF);
+    display: grid;
+    place-items: center;
+    margin: 0 auto 16px;
+}
+
+.features__icon img {
+    width: 40px;
+    height: 40px;
+}
+
+.features__title {
+    color: var(--text);
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.features__text {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 260px;
+    margin: 0 auto;
+}

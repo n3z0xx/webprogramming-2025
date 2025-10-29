@@ -1,0 +1,60 @@
+/* ===== BRAINSTORM CTA ===== */
+.brainstorm {
+  margin: 0;
+  padding: 0;
+  background: url('../static/brainstorm.png') center/cover no-repeat;
+}
+
+.brainstorm__container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 48px 20px;
+  min-height: 425px;
+  display: flex;
+  align-items: center;
+}
+
+.brainstorm__content {
+  color: #fff;
+  max-width: 620px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.brainstorm__eyebrow {
+  color: var(--brand-muted);
+  letter-spacing: 0.14em;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.brainstorm__title {
+  font-weight: 900;
+  font-size: clamp(28px, 4.8vw, 48px);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.brainstorm__desc {
+  color: #E9E5FF;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.brainstorm__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 26px;
+  border-radius: 9999px;
+  text-decoration: none;
+  background: var(--brand-primary);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 14px 30px rgba(2, 6, 23, 0.25);
+}
+
+.brainstorm__cta:hover {
+  background: var(--brand-secondary);
+}
